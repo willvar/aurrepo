@@ -1,6 +1,6 @@
 # Maintainer: William Varmus <0 at willvar dot tw>
 
-pkgname=asc-bin
+pkgname=app-store-connect-cli-bin
 pkgver=7.8.0
 pkgrel=1
 pkgdesc='Unofficial command-line client for App Store Connect'
@@ -8,7 +8,9 @@ arch=('x86_64')
 url='https://github.com/rorkai/App-Store-Connect-CLI'
 license=('MIT')
 depends=('ca-certificates')
-conflicts=('asc-git')
+provides=("asc-bin=${pkgver}")
+conflicts=('asc' 'asc-bin' 'asc-git' 'app-store-connect-cli')
+replaces=('asc-bin')
 options=('!strip' '!debug')
 _commit='d8a7da9163c9fa36384a91fa863f93dd6f68ac23'
 _binary="${pkgname}-${pkgver}-linux-amd64"
