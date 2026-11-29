@@ -8,7 +8,7 @@
 
 | 包名 | 描述 | AUR 链接 |
 |------|------|----------|
-| [asc-bin](asc-bin/) | 非官方 App Store Connect 命令行客户端 | [AUR](https://aur.archlinux.org/packages/asc-bin) |
+| [app-store-connect-cli-bin](app-store-connect-cli-bin/) | 非官方 App Store Connect 命令行客户端 | [AUR](https://aur.archlinux.org/packages/app-store-connect-cli-bin) |
 | [aurpick](aurpick/) | 轻松安装 AUR 包的任意版本 — 当前、历史或更新版本 | [AUR](https://aur.archlinux.org/packages/aurpick) |
 | [nginx-mainline-mod-zstd-git](nginx-mainline-mod-zstd-git/) | Nginx 主线版 Zstandard 压缩模块 | [AUR](https://aur.archlinux.org/packages/nginx-mainline-mod-zstd-git) |
 | [ossfs-bin](ossfs-bin/) | 基于 FUSE 的阿里云 OSS 文件系统 | [AUR](https://aur.archlinux.org/packages/ossfs-bin) |
