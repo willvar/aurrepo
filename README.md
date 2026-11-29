@@ -8,6 +8,7 @@ This repository maintains packages for the [Arch User Repository](https://aur.ar
 
 | Package | Description | AUR Link |
 |---------|-------------|----------|
+| [app-store-connect-cli](app-store-connect-cli/) | Unofficial App Store Connect CLI (built from source) | [AUR](https://aur.archlinux.org/packages/app-store-connect-cli) |
 | [app-store-connect-cli-bin](app-store-connect-cli-bin/) | Unofficial command-line client for App Store Connect | [AUR](https://aur.archlinux.org/packages/app-store-connect-cli-bin) |
 | [aurpick](aurpick/) | Easily install any version of AUR packages — current, historical, or newer | [AUR](https://aur.archlinux.org/packages/aurpick) |
 | [nginx-mainline-mod-zstd-git](nginx-mainline-mod-zstd-git/) | Zstandard compression module for mainline nginx | [AUR](https://aur.archlinux.org/packages/nginx-mainline-mod-zstd-git) |
